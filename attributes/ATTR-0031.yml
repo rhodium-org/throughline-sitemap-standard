@@ -1,0 +1,39 @@
+uid: ATTR-0031
+type: attribute
+status: ratified
+title: A component's shown if
+text: 'A component''s shown if: Text; optional. The situation in which the component
+  shows, in words, where its appearances cannot say it: inside another component
+  on one page only, or only while something happens. A drawing tool annotates the
+  component with it; no check reads it, since it is words.'
+rationale: 'Found 13 December 2026, checking navigator.iddn.uk''s sitemap: the card
+  holds a Ratify block on the Ratify page alone and a Surgery block on the Edit page
+  alone, and a status panel shows only while a graph opens. An appearance places
+  a whole component on a page, and a component composed inside another is there on
+  every page that shows its parent, so the sitemap could say neither. Placing the
+  blocks as overlays that nothing opens broke the overlay rule. Words, as an element''s
+  shown if (ATTR-0030) are, because the situations are the site''s own.'
+normative: true
+links:
+- target: REG-0003
+  type: belongs_to
+  stamp: sha256:48ce6b0528449e1924b6c41979456ff95ba8eb05f9e88a1cd94d49ad757b15bc
+- target: TYPE-0002
+  type: has_type
+  stamp: sha256:d8ac3b1987547a76561c1798f633f1721c94cb7be68bbf9ea3d8b660ed616be2
+attrs:
+  name: shown_if
+  origin: ai
+ratifications:
+- by: Henry Grech-Cini
+  at: '2026-12-13T19:02:53Z'
+  fingerprint: sha256:f5b083d1c2f046f4374dce18cfed44cd28414481e9168046cb98558436bec6b2
+  content:
+    type: attribute
+    text: 'A component''s shown if: Text; optional. The situation in which the component
+      shows, in words, where its appearances cannot say it: inside another component
+      on one page only, or only while something happens. A drawing tool annotates
+      the component with it; no check reads it, since it is words.'
+    normative: true
+    derived: false
+    attrs: {}
