@@ -1,6 +1,6 @@
 uid: ATTR-0031
 type: attribute
-status: proposed
+status: ratified
 title: A component's shown if
 text: 'A component''s shown if: Text; optional. The situation in which the component
   shows, in words, where its appearances cannot say it: inside another component
@@ -24,3 +24,16 @@ links:
 attrs:
   name: shown_if
   origin: ai
+ratifications:
+- by: Henry Grech-Cini
+  at: '2026-12-13T19:02:53Z'
+  fingerprint: sha256:f5b083d1c2f046f4374dce18cfed44cd28414481e9168046cb98558436bec6b2
+  content:
+    type: attribute
+    text: 'A component''s shown if: Text; optional. The situation in which the component
+      shows, in words, where its appearances cannot say it: inside another component
+      on one page only, or only while something happens. A drawing tool annotates
+      the component with it; no check reads it, since it is words.'
+    normative: true
+    derived: false
+    attrs: {}
