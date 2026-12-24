@@ -24,13 +24,16 @@ attrs:
   origin: ai
 ratifications:
 - by: Henry Grech-Cini
-  id: github:rhodium289
-  at: '2026-11-16T12:21:01Z'
-  fingerprint: sha256:5c083753bb81df7067819738a612590b99b05deb226458ea99a13c6f1701b9ca
+  at: '2026-12-24T18:52:45Z'
+  fingerprint: sha256:127f2b69646fe4e54aaeb22faeca0036298f90e85746970f9cade5039f6e8a59
   content:
     type: guidance
-    text: 'The authoring guidance a sitemap graph copies: the order to write a graph
-      in, and the rules tl check cannot enforce, which the design checker tests.'
+    text: 'The authoring guidance a sitemap graph copies, as sitemap-guidance.md
+      at its root: the order to write a graph in, and the rules tl check cannot enforce,
+      which the design checker tests.'
     normative: true
     derived: false
     attrs: {}
+  files:
+    guidance/sitemap-guidance.md: sha256:52f048431171fe4238159a7f45bc7d5107ebf450e5df7a5517a061d936c44b82
+  id: github:rhodium289
